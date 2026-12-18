@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Données volumineuses
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+# Modèles entraînés
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
