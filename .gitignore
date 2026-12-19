@@ -14,7 +14,9 @@ env/
 .ipynb_checkpoints/
 
 # IDE
-.vscode/
+.vscode/*
+!.vscode/
+!.vscode/settings.json
 .idea/
 
 # Variables d'environnement et secrets
