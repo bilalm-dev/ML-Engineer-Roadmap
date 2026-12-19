@@ -100,3 +100,4 @@ This repository is a living record of my learning journey.
 Its content will evolve as I acquire new knowledge, complete exercises and improve CourtVision.
 
 The objective is to build solid foundations and progressively develop the skills required to work as a Machine Learning Engineer.
+
